@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Para ti</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="contenedor">
+    <div class="sobre" id="sobre" onclick="abrirCarta()">
+      <div class="solapa"></div>
+      <div class="carta">
+        <h1>Hola, [Su Nombre]</h1>
+        <p>
+          Quería hacer algo distinto para decirte lo mucho que me gustas.
+          Cada vez que hablo contigo me alegras el día y quería que tuvieras
+          este pequeño espacio hecho solo para ti.
+        </p>
+        <p class="firma">Con cariño,<br>Guillermo</p>
+      </div>
+      <div class="frente"></div>
+    </div>
+    <p class="instruccion" id="instruccion">Toca el sobre para abrirlo</p>
+  </div>
+
+  <script>
+    function abrirCarta() {
+      document.getElementById('sobre').classList.toggle('abierto');
+      const texto = document.getElementById('instruccion');
+      texto.textContent = document.getElementById('sobre').classList.contains('abierto')
+        ? 'Toca de nuevo para cerrarlo'
+        : 'Toca el sobre para abrirlo';
+    }
+  </script>
+</body>
+</html>
