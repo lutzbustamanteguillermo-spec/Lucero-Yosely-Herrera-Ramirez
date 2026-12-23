@@ -2,35 +2,194 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Para ti</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#1a0812">
+  <title>Para Lucero Yosely Herrera Ramírez</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Playfair+Display:ital,wght@0,500;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="contenedor">
+  <div class="estrellas" id="estrellas"></div>
+
+  <!-- Pantalla 1: Sobre cerrado -->
+  <main class="escena-sobre" id="escenaSobre">
+    <div class="encabezado-previo">
+      <span class="etiqueta">Una carta especial para ti</span>
+      <h1 class="nombre-portada">Lucero Yosely</h1>
+    </div>
+
     <div class="sobre" id="sobre" onclick="abrirCarta()">
       <div class="solapa"></div>
-      <div class="carta">
-        <h1>Hola, [Su Nombre]</h1>
-        <p>
-          Quería hacer algo distinto para decirte lo mucho que me gustas.
-          Cada vez que hablo contigo me alegras el día y quería que tuvieras
-          este pequeño espacio hecho solo para ti.
-        </p>
-        <p class="firma">Con cariño,<br>Guillermo</p>
-      </div>
+      <div class="carta-interior"></div>
       <div class="frente"></div>
+      <div class="sello">
+        <span>L</span>
+      </div>
     </div>
-    <p class="instruccion" id="instruccion">Toca el sobre para abrirlo</p>
-  </div>
+
+    <p class="instruccion">Toca el sello para abrir tu carta</p>
+  </main>
+
+  <!-- Pantalla 2: Carta abierta completa -->
+  <section class="contenedor-carta" id="contenedorCarta">
+    <article class="hoja">
+      <div class="ornamento">✦ &nbsp; ❦ &nbsp; ✦</div>
+
+      <header class="cabecera-carta">
+        <p class="para">Para la mujer que ilumina mis días,</p>
+        <h2>Lucero Yosely Herrera Ramírez</h2>
+        <div class="linea-dorada"></div>
+      </header>
+
+      <div class="cuerpo-carta">
+        <p class="saludo">Querida Lucero,</p>
+
+        <p>
+          Quise crear este pequeño rincón en internet solo para ti, porque una mujer tan extraordinaria como tú merece detalles que se queden guardados para siempre. A veces las palabras del día a día se quedan cortas para expresar todo lo que provocas en mí, y hoy quería tomarme el tiempo de decírtelo con calma y desde el corazón.
+        </p>
+
+        <p>
+          Admiro profundamente la mujer en la que te has convertido a tus 29 años. No solo eres hermosa por fuera —con esa mirada que cautiva y esa sonrisa capaz de cambiarme el día entero—, sino que tienes una belleza todavía más grande por dentro. Eres increíblemente trabajadora, dedicada, valiente y con un corazón enorme que sigue dando lo mejor de sí incluso cuando el mundo se pone difícil.
+        </p>
+
+        <p>
+          Sé que tu camino no siempre ha sido sencillo y que has pasado por mucho. Sé que ha habido momentos pesados, batallas silenciosas y días en los que tuviste que ser fuerte incluso cuando estabas cansada. Y precisamente por eso te admiro tanto: porque a pesar de todo, sigues de pie, sigues brillando y sigues luchando por tus sueños con una fuerza admirable.
+        </p>
+
+        <p>
+          Pero hoy quiero que sepas algo muy importante: <strong>ya no tienes que cargar con todo tú sola</strong>. Ya llegué yo a tu vida, y mi mayor deseo es hacer que tus días sean más ligeros, más bonitos y llenos de paz. Quiero ser ese lugar seguro al que puedas llegar después de un día largo, el abrazo que te recargue el alma, la risa que te saque del estrés y la persona que te recuerde todos los días lo valiosa y maravillosa que eres.
+        </p>
+
+        <p>
+          No quiero ser una historia pasajera; quiero sumar a tu vida, cuidarte, apoyarte en cada meta que te propongas y demostrarte con hechos que mereces un amor bonito, tranquilo y sincero.
+        </p>
+
+        <!-- Frase especial -->
+        <blockquote class="cita-especial">
+          <p>
+            Muchos te dirán que eres bonita,<br>
+            que tus ojos parecen estrellas<br>
+            y tu sonrisa anuncia la primavera.
+          </p>
+          <p>
+            Pero yo quiero conocerte<br>
+            cuando no intentas ser perfecta,<br>
+            cuando hablas de cosas extrañas,<br>
+            cuando te ríes sin motivo<br>
+            y tu mente viaja a otros mundos.
+          </p>
+          <p>
+            Porque la belleza puede detener una mirada,<br>
+            pero son tus rarezas<br>
+            las que podrían convencer a mi alma<br>
+            de quedarse para siempre.
+          </p>
+          <cite>— Nathan Hermen —</cite>
+        </blockquote>
+
+        <!-- Poema con rima -->
+        <div class="bloque-poema">
+          <h3>Para ti, mi Lucero</h3>
+          <div class="estrofa">
+            Eres luz que no se apaga, mi dulce Lucero,<br>
+            mujer de mirada firme y alma de cristal,<br>
+            con tus veintinueve años y tu paso sincero,<br>
+            has vencido tormentas con fuerza sin igual.
+          </div>
+          <div class="estrofa">
+            Sé que el camino a veces fue duro y pesado,<br>
+            que cargaste silencios sin dejar de luchar,<br>
+            pero hoy estoy aquí, caminando a tu lado,<br>
+            para que en mis brazos puedas descansar.
+          </div>
+          <div class="estrofa">
+            Admiro tu entrega, tu risa y tu esencia,<br>
+            tu esfuerzo diario y tu forma de ser,<br>
+            quiero ser tu calma, tu paz, tu paciencia,<br>
+            y darte el cariño que debes tener.
+          </div>
+          <div class="estrofa">
+            No vengo a cambiarte, vengo a cuidarte,<br>
+            a ser el refugio donde puedas volver,<br>
+            porque entre mil mundos elegí encontrarte,<br>
+            y hacerte feliz en cada amanecer.
+          </div>
+        </div>
+
+        <p>
+          Gracias por existir, por permitirme entrar en tu vida y por ser exactamente quien eres. Lo mejor de tu historia apenas está comenzando, y me encantaría escribirlo contigo.
+        </p>
+
+        <div class="firma">
+          <p>Con todo mi cariño y admiración,</p>
+          <span class="nombre-firma">Guillermo</span>
+        </div>
+      </div>
+
+      <div class="acciones">
+        <button class="btn-corazones" onclick="lanzarMagia()">Enviar un abrazo ✦</button>
+        <button class="btn-cerrar" onclick="cerrarCarta()">Volver al sobre</button>
+      </div>
+    </article>
+  </section>
 
   <script>
+    // Generar estrellas suaves de fondo
+    const contenedorEstrellas = document.getElementById('estrellas');
+    for (let i = 0; i < 45; i++) {
+      const estrella = document.createElement('span');
+      estrella.className = 'estrella';
+      estrella.style.left = Math.random() * 100 + '%';
+      estrella.style.top = Math.random() * 100 + '%';
+      estrella.style.animationDelay = (Math.random() * 4) + 's';
+      estrella.style.animationDuration = (3 + Math.random() * 4) + 's';
+      const tam = 2 + Math.random() * 3;
+      estrella.style.width = tam + 'px';
+      estrella.style.height = tam + 'px';
+      contenedorEstrellas.appendChild(estrella);
+    }
+
     function abrirCarta() {
-      document.getElementById('sobre').classList.toggle('abierto');
-      const texto = document.getElementById('instruccion');
-      texto.textContent = document.getElementById('sobre').classList.contains('abierto')
-        ? 'Toca de nuevo para cerrarlo'
-        : 'Toca el sobre para abrirlo';
+      const sobre = document.getElementById('sobre');
+      const escenaSobre = document.getElementById('escenaSobre');
+      const contenedorCarta = document.getElementById('contenedorCarta');
+
+      sobre.classList.add('abierto');
+      lanzarMagia();
+
+      setTimeout(() => {
+        escenaSobre.classList.add('oculto');
+        contenedorCarta.classList.add('visible');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }, 650);
+    }
+
+    function cerrarCarta() {
+      const sobre = document.getElementById('sobre');
+      const escenaSobre = document.getElementById('escenaSobre');
+      const contenedorCarta = document.getElementById('contenedorCarta');
+
+      contenedorCarta.classList.remove('visible');
+      setTimeout(() => {
+        escenaSobre.classList.remove('oculto');
+        sobre.classList.remove('abierto');
+      }, 300);
+    }
+
+    function lanzarMagia() {
+      const simbolos = ['✦', '♥', '✧', '❦'];
+      for (let i = 0; i < 18; i++) {
+        const particula = document.createElement('span');
+        particula.className = 'particula';
+        particula.textContent = simbolos[Math.floor(Math.random() * simbolos.length)];
+        particula.style.left = (10 + Math.random() * 80) + 'vw';
+        particula.style.animationDuration = (2.2 + Math.random() * 1.8) + 's';
+        particula.style.fontSize = (14 + Math.random() * 14) + 'px';
+        document.body.appendChild(particula);
+        setTimeout(() => particula.remove(), 4000);
+      }
     }
   </script>
 </body>
