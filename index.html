@@ -129,7 +129,7 @@
       </div>
 
       <div class="acciones">
-        <button class="btn-corazones" onclick="lanzarMagia()">Enviar un abrazo ✦</button>
+        <button class="btn-corazones" onclick="enviarAbrazo()">Enviar un abrazo ✦</button>
         <button class="btn-cerrar" onclick="cerrarCarta()">Volver al sobre</button>
       </div>
     </article>
@@ -176,6 +176,13 @@
         escenaSobre.classList.remove('oculto');
         sobre.classList.remove('abierto');
       }, 300);
+    }
+
+    function enviarAbrazo() {
+        if (navigator.vibrate) {
+        navigator.vibrate([100, 60, 180]);
+      }
+      lanzarMagia();
     }
 
     function lanzarMagia() {
