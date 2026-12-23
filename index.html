@@ -41,7 +41,7 @@
         <div class="modal-contenido">
             <span class="candado">✦</span>
             <h3>Palabra secreta</h3>
-            <p class="subtitulo-clave">Escribe nuestra palabra para abrir la carta</p>
+            <p class="subtitulo-clave">Escribe la cancion que te canto para abrir la carta</p>
             <input type="text" id="inputClave" placeholder="Escribe aquí..." autocomplete="off">
             <p class="mensaje-clave" id="mensajeClave"></p>
             <button class="btn-corazones" onclick="verificarClave()">Desbloquear ✦</button>
@@ -211,7 +211,7 @@
                 setTimeout(() => {
                     cerrarModal();
                     abrirCarta();
-                }, 1600);
+                }, 3000);
             } else {
                 mensaje.textContent = 'Mmm... esa no es, intenta de nuevo';
                 mensaje.className = 'mensaje-clave error';
